@@ -1,4 +1,4 @@
-########## Paper 1 Reviewers Comments ###########
+########## Paper 1 Reviewers Comments ######################
 
 # =============================================================================
 # CELL 1: AUTO-INSTALL REQUIRED PACKAGES
